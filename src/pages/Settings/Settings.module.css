@@ -1,0 +1,45 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  max-width: 760px;
+}
+
+.pageHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.title {
+  font-size: var(--fs-2xl);
+  color: var(--color-text-primary);
+}
+
+.subtitle {
+  font-size: var(--fs-sm);
+  color: var(--color-text-secondary);
+}
+
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.saveBar {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: var(--space-2);
+  padding-bottom: var(--space-4);
+}
+
+@media (max-width: 640px) {
+  .saveBar {
+    justify-content: stretch;
+  }
+
+  .saveBar > * {
+    width: 100%;
+  }
+}

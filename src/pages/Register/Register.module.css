@@ -1,0 +1,54 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.footerLink {
+  font-weight: var(--fw-semibold);
+  color: var(--color-primary);
+}
+
+.footerLink:hover {
+  text-decoration: underline;
+}
+
+.strengthMeter {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.strengthBar {
+  height: 4px;
+  flex: 1;
+  border-radius: var(--radius-full);
+  background: var(--color-border);
+  transition: background var(--transition-fast);
+}
+
+.strengthLevel1 {
+  background: var(--color-danger);
+}
+
+.strengthLevel2 {
+  background: var(--color-warning);
+}
+
+.strengthLevel3 {
+  background: #eab308;
+}
+
+.strengthLevel4 {
+  background: var(--color-success);
+}
+
+.strengthLabel {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-tertiary);
+  white-space: nowrap;
+  min-width: 42px;
+  text-align: right;
+}

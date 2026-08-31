@@ -1,0 +1,47 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-bold);
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+.uppercase {
+  text-transform: uppercase;
+  font-size: 0.6875rem;
+}
+
+.behavioral {
+  color: var(--color-tag-behavioral);
+  background: var(--color-tag-behavioral-bg);
+}
+
+.hr {
+  color: var(--color-tag-hr);
+  background: var(--color-tag-hr-bg);
+}
+
+.situational {
+  color: var(--color-tag-situational);
+  background: var(--color-tag-situational-bg);
+}
+
+.technical {
+  color: var(--color-tag-technical);
+  background: var(--color-tag-technical-bg);
+}
+
+.difficulty {
+  color: var(--color-text-secondary);
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  font-family: var(--font-family-mono);
+}
+
+.neutral {
+  color: var(--color-text-secondary);
+  background: var(--color-surface-alt);
+}

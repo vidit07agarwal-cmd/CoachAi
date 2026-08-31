@@ -1,0 +1,53 @@
+.card {
+  position: relative;
+  overflow: hidden;
+  background: var(--gradient-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--space-6);
+  color: #fff;
+  box-shadow: var(--shadow-glow-primary);
+}
+
+.label {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.75);
+  margin-bottom: var(--space-3);
+}
+
+.valueRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.value {
+  font-size: var(--fs-4xl);
+  font-weight: var(--fw-extrabold);
+  font-variant-numeric: tabular-nums;
+}
+
+.trendIcon {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.description {
+  font-size: var(--fs-sm);
+  color: rgba(255, 255, 255, 0.85);
+  line-height: var(--lh-relaxed);
+  max-width: 260px;
+  position: relative;
+  z-index: 1;
+}
+
+.sparkline {
+  position: absolute;
+  bottom: var(--space-4);
+  right: var(--space-4);
+  width: 120px;
+  height: 40px;
+  opacity: 0.9;
+}

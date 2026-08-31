@@ -1,0 +1,9 @@
+.wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.controlsRow {
+  display: flex;
+  gap: var(--space-3);
+}

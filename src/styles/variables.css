@@ -1,0 +1,146 @@
+:root {
+  /* ===== Brand / Primary Colors ===== */
+  --color-primary: #7c3aed;
+  --color-primary-light: #8b5cf6;
+  --color-primary-dark: #6d28d9;
+  --color-primary-50: #f5f3ff;
+  --color-primary-100: #ede9fe;
+  --color-primary-200: #ddd6fe;
+
+  --gradient-primary: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+  --gradient-primary-hover: linear-gradient(135deg, #6d28d9 0%, #9333ea 100%);
+  --gradient-hero-bg: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 40%, #f8fafc 100%);
+  --gradient-text: linear-gradient(135deg, #7c3aed 0%, #a855f7 100%);
+
+  /* ===== Neutrals ===== */
+  --color-bg: #f8f9fc;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f8fafc;
+  --color-border: #e5e7eb;
+  --color-border-light: #eef0f4;
+
+  --color-text-primary: #14151a;
+  --color-text-secondary: #6b7280;
+  --color-text-tertiary: #9ca3af;
+  --color-text-inverse: #ffffff;
+
+  /* ===== Semantic Colors ===== */
+  --color-success: #16a34a;
+  --color-success-bg: #dcfce7;
+  --color-warning: #d97706;
+  --color-warning-bg: #fef3c7;
+  --color-danger: #dc2626;
+  --color-danger-bg: #fee2e2;
+  --color-info: #2563eb;
+  --color-info-bg: #dbeafe;
+
+  /* Category tag colors (from Question Bank / Dashboard) */
+  --color-tag-behavioral: #7c3aed;
+  --color-tag-behavioral-bg: #ede9fe;
+  --color-tag-hr: #4f46e5;
+  --color-tag-hr-bg: #e0e7ff;
+  --color-tag-situational: #0891b2;
+  --color-tag-situational-bg: #cffafe;
+  --color-tag-technical: #059669;
+  --color-tag-technical-bg: #d1fae5;
+
+  /* ===== Studio / Dark surfaces (Practice camera panel) ===== */
+  --color-studio-bg: #14151f;
+  --color-studio-bg-alt: #1c1d2b;
+  --color-studio-border: #2a2b3d;
+
+  /* ===== Typography ===== */
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 1.875rem;
+  --fs-3xl: 2.25rem;
+  --fs-4xl: 3rem;
+  --fs-5xl: 3.75rem;
+
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  --lh-tight: 1.1;
+  --lh-normal: 1.5;
+  --lh-relaxed: 1.7;
+
+  /* ===== Spacing scale ===== */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+
+  /* ===== Radius ===== */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
+  --radius-full: 999px;
+
+  /* ===== Shadows ===== */
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.08), 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-md: 0 4px 12px rgba(16, 24, 40, 0.08);
+  --shadow-lg: 0 12px 24px rgba(16, 24, 40, 0.10);
+  --shadow-xl: 0 20px 40px rgba(16, 24, 40, 0.14);
+  --shadow-glow-primary: 0 8px 24px rgba(124, 58, 237, 0.35);
+
+  /* ===== Glassmorphism ===== */
+  --glass-bg: rgba(255, 255, 255, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.35);
+  --glass-blur: blur(16px);
+
+  /* ===== Layout ===== */
+  --sidebar-width: 260px;
+  --sidebar-width-collapsed: 84px;
+  --navbar-height: 76px;
+  --container-max: 1400px;
+
+  /* ===== Transitions ===== */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ===== Z-index scale ===== */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal-backdrop: 300;
+  --z-modal: 310;
+  --z-toast: 400;
+  --z-tooltip: 500;
+}
+
+[data-theme='dark'] {
+  --color-bg: #0d0e14;
+  --color-surface: #16171f;
+  --color-surface-alt: #1c1d27;
+  --color-border: #2a2b38;
+  --color-border-light: #23242f;
+
+  --color-text-primary: #f4f4f6;
+  --color-text-secondary: #a1a1ab;
+  --color-text-tertiary: #71717a;
+
+  --gradient-hero-bg: linear-gradient(135deg, #16121f 0%, #1a1526 40%, #0d0e14 100%);
+  --glass-bg: rgba(22, 23, 31, 0.65);
+  --glass-border: rgba(255, 255, 255, 0.08);
+}

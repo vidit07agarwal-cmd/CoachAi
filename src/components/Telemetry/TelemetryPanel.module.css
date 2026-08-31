@@ -1,0 +1,96 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+
+.cardStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.faceSection {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border-light);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.faceRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.faceLabel {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-semibold);
+  color: var(--color-text-primary);
+}
+
+.faceValue {
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-bold);
+}
+
+.faceGood {
+  color: var(--color-success);
+}
+
+.faceWarn {
+  color: var(--color-warning);
+}
+
+.faceHint {
+  font-size: var(--fs-xs);
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--space-3);
+}
+
+.confidenceSection {
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border-light);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.confidenceBadge {
+  text-align: center;
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-extrabold);
+  letter-spacing: 0.04em;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+}
+
+.confidenceGood {
+  color: var(--color-success);
+  background: var(--color-success-bg);
+}
+
+.confidenceWarn {
+  color: var(--color-warning);
+  background: var(--color-warning-bg);
+}
+
+.confidenceBad {
+  color: var(--color-danger);
+  background: var(--color-danger-bg);
+}
